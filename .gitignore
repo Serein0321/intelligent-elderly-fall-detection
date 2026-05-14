@@ -1,0 +1,38 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Server runtime files
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Android and Gradle
+.gradle/
+**/.gradle/
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+**/local.properties
+
+# Arduino and embedded build outputs
+*.bin
+*.elf
+*.map
+*.hex
+*.uf2
+*.o
+*.a
